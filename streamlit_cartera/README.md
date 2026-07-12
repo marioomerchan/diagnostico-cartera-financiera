@@ -1,4 +1,4 @@
-# Dashboard Streamlit elegante — Financiera Andina
+# Dashboard Streamlit — Financiera Andina
 
 ## Archivos
 
@@ -35,5 +35,5 @@ python -m pip install -r requirements.txt
 ## Ejecución
 
 ```bash
-streamlit run app_cartera_elegante.py
+streamlit run app_cartera.py
 ```
